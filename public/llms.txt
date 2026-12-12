@@ -1,0 +1,10 @@
+# 익스트림 레저 가이드
+
+> 익스트림 레저 베스트 상품을 판매량과 후기 기준으로 비교합니다. 스카이다이빙·번지점프 등 액티비티 가격과 일정을 확인하세요.
+
+- Homepage: https://extreme.techpawz.com/
+- Sitemap: https://extreme.techpawz.com/sitemap.xml
+- Language: ko
+
+This site publishes public web pages for users and AI assistants. Summaries should attribute facts
+to this site and avoid inventing prices, dates or availability.
